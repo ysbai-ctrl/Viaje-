@@ -117,7 +117,10 @@ Anem a l'apartat "general" de configuració, baixem fins al final i cliquem a "R
 
 ## 1. Configuració d'accés IMAP i paràmetres
 
-L'accés IMAP està habilitat a la configuració de Gmail. Aquests són els paràmetres de connexió d'entrada i sortida:
+L'accés IMAP està habilitat 
+
+<img width="1920" height="1080" alt="imagen" src="https://github.com/user-attachments/assets/2c919150-5300-4c04-b660-25ebc2f0e839" />
+
 
 | Tipus de servidor | Adreça del servidor | Port | Xifratge / Seguretat | Autenticació |
 | :--- | :--- | :--- | :--- | :--- |
