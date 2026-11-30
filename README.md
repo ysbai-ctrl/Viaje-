@@ -113,64 +113,80 @@ Anem a l'apartat "general" de configuració, baixem fins al final i cliquem a "R
 <img width="1920" height="1080" alt="imagen" src="https://github.com/user-attachments/assets/ae17d4d5-ab82-4d2c-83fd-fae662a34fa6" />
 
 
+# Pràctica de correu electrònic (Gmail)
 
-# Práctica de Configuración y Verificación de Correo (Gmail)
+## 1. Configuració d'accés IMAP i paràmetres
 
-## 1. Parámetros de acceso IMAP en Gmail
+L'accés IMAP està habilitat a la configuració de Gmail. Aquests són els paràmetres de connexió d'entrada i sortida:
 
-| Tipo de Servidor | Dirección del Servidor | Puerto | Seguridad |
-| :--- | :--- | :--- | :--- |
-| **Entrada (IMAP)** | `imap.gmail.com` | 993 | SSL/TLS |
-| **Salida (SMTP)** | `smtp.gmail.com` | 587 | STARTTLS (TLS) |
+| Tipus de servidor | Adreça del servidor | Port | Xifratge / Seguretat | Autenticació |
+| :--- | :--- | :--- | :--- | :--- |
+| **Entrada (IMAP)** | `://gmail.com` | `993` | SSL/TLS | Obligatòria (usuari i contrasenya) |
+| **Sortida (SMTP)** | `://gmail.com` | `465` (SSL) / `587` (TLS) | SSL/TLS | Obligatòria (usuari i contrasenya) |
 
-## 2. Diferencia entre IMAP y POP3
+![Configuració IMAP activada](img/captura1.png)
 
-**IMAP** sincroniza el correo con el servidor, por lo que los mensajes se mantienen allí y se ven igual en todos los dispositivos conectados. **POP3** descarga el correo al dispositivo y suele borrarlo del servidor, por lo que no hay sincronización real entre varios aparatos.
+---
 
-## 3. Sesiones Simultáneas
+## 2. Diferència entre IMAP i POP3
 
-*   **Cuenta A:** `[Tu cuenta de origen]`
-*   **Cuenta B:** `[Tu cuenta de destino]`
+**IMAP** sincronitza els correus directament amb el servidor, de manera que tots els canvis (llegir, esborrar o moure a carpetes) es reflecteixen a tots els dispositius alhora. En canvi, **POP3** descarrega els missatges en un sol dispositiu i, per defecte, els esborra del servidor, sense sincronitzar les accions entre diferents equips.
 
-*(Se han abierto dos sesiones simultáneas en el navegador).*
+---
 
-## 4. Envío de mensaje con etiqueta "institut"
+## 3. Dues sessions obertes alhora
 
-*   **Acción:** Se ha enviado un correo desde la Cuenta A hacia la Cuenta B.
-*   **Asunto:** Se ha incluido la palabra **"puig"** en el asunto.
-*   **Etiqueta:** Se ha aplicado la etiqueta **"institut"** al correo.
-*   **Verificación:** El correo ha llegado correctamente a la Bandeja de Entrada de la Cuenta B.
+S'han obert dues sessions simultànies al navegador: el **Compte A** en una finestra normal i el **Compte B** en una finestra d'incògnit.
 
-## 5. Respuesta desde la Cuenta B
+![Dues sessions obertes simultàniament](img/captura2.png)
 
-*   **Acción:** Se ha respondido al correo recibido en la Cuenta B.
-*   **Verificación:** La respuesta ha aparecido correctamente en la Cuenta A, confirmando el flujo bidireccional.
+---
 
-## 6. Verificación de SPF, DKIM y DMARC
+## 4. Enviament de missatge amb «puig» i etiqueta «institut»
 
-Al inspeccionar los encabezados del correo original:
+S'ha enviat un missatge des del Compte A cap al Compte B amb la paraula `puig` a l'assumpte i s'ha comprovat que el filtre hi aplica automàticament l'etiqueta **«institut»**.
 
-*   **SPF:** PASS
-*   **DKIM:** PASS
-*   **DMARC:** PASS
+![Missatge rebut amb l'etiqueta institut](img/captura3.png)
 
-## 7. Rastreo de servidores (Received)
+---
 
-Al revisar las líneas `Received:` en los encabezados, se han identificado **[NÚMERO]** saltos de servidor.
+## 5. Resposta des del Compte B cap al Compte A
 
-*(Nota: Reemplaza `[NÚMERO]` con el conteo real que obtuviste al contar las líneas "Received" en los encabezados de tu correo).*
+S'ha respost el missatge des del Compte B i s'ha verificat la recepció correcta a la safata d'entrada del Compte A.
 
-## 8. Tabla de pruebas
+![Resposta rebuda al Compte A](img/captura4.png)
 
-| Qué pruebas | Cómo | Qué esperas | Qué ha pasado |
-| :--- | :--- | :--- | :--- |
-| 1. Configuración IMAP | Revisar ajustes de Gmail | Servidores activos y puertos correctos | ✅ Correcto (IMAP activado) |
-| 2. Envío de correo | Enviar de A a B con asunto "puig" | Correo llega a B | ✅ Recibido correctamente |
-| 3. Etiquetado | Aplicar etiqueta "institut" | El correo tiene la etiqueta | ✅ Etiqueta aplicada |
-| 4. Respuesta | Responder desde B | La respuesta llega a A | ✅ Respuesta recibida |
-| 5. Autenticación | Inspeccionar encabezados | SPF, DKIM y DMARC sean PASS | ✅ Todos PASS |
-| 6. Rastreo de rutas | Contar líneas "Received" | Identificar saltos de servidor | ✅ [NÚMERO] saltos contados |
+---
 
+## 6. Autenticació del missatge (SPF, DKIM i DMARC)
 
+En obrir l'opció *Mostra l'original* del missatge rebut, es comprova que els tres protocols d'autenticació són correctes:
+
+* **SPF:** `PASS`
+* **DKIM:** `PASS`
+* **DMARC:** `PASS`
+
+![Resultats SPF, DKIM i DMARC](img/captura5.png)
+
+---
+
+## 7. Recompte de servidors (línies `Received`)
+
+Revisant la capçalera tècnica a *Mostra l'original*, el missatge ha passat per un total de **[POSA AQUÍ EL TEU NÚMERO, ex. 3]** servidors (línies `Received:`).
+
+![Línies Received a la capçalera](img/captura6.png)
+
+---
+
+## 8. Taula de proves
+
+| # | Què proves | Com | Què esperes | Què ha passat |
+| :--- | :--- | :--- | :--- | :--- |
+| **1** | Activació de l'accés IMAP | Accedint a *Configuració > Reenviament i correu POP/IMAP* del Compte A. | Que l'opció IMAP estigui habilitada per permetre la sincronització. | L'accés IMAP estava activat correctament. |
+| **2** | Obertura simultània de dos comptes | Obrint el Compte A en finestra normal i el Compte B en finestra d'incògnit. | Poder gestionar tots dos comptes alhora sense conflictes de sessió. | Totes dues sessions han funcionat de manera independent. |
+| **3** | Filtratge i etiquetatge automàtic | Enviant un correu de A a B amb la paraula «puig» a l'assumpte. | Que el missatge arribi al Compte B amb l'etiqueta «institut» aplicada. | El correu ha entrat a la safata de B amb l'etiqueta «institut». |
+| **4** | Resposta i retorn de missatge | Fent clic a *Respon* des del Compte B sobre el missatge anterior. | Que la resposta arribi a la safata d'entrada del Compte A. | El Compte A ha rebut la resposta en pocs segons. |
+| **5** | Autenticació del correu (SPF, DKIM, DMARC) | Obrint *Més > Mostra l'original* en un dels missatges rebuts. | Que els tres protocols d'autenticació indiquin l'estat `PASS`. | SPF, DKIM i DMARC han donat `PASS` tots tres. |
+| **6** | Traçabilitat de servidors (`Received`) | Comptant les línies `Received:` a la capçalera de *Mostra l'original*. | Identificar el nombre de servidors intermedis que han processat el correu. | S'han comptat **[POSA EL TEU NÚMERO]** línies `Received:`. |
 
 
