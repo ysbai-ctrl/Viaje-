@@ -28,16 +28,27 @@ Amb IMAP, els correus es queden guardats al servidor (al núvol) i es van actual
 | **Seguridad** | `SSL` | `SSL` / `TLS` |
 | **Autenticación** | Sí | Sí |
 
-
+En primer lloc, fem clic a la icona "+" per crear una etiqueta nova
 <img width="1920" height="1080" alt="imagen" src="https://github.com/user-attachments/assets/d3572dac-78d6-42cb-a938-993a31521f09" />
+Escrivim el nom de l'etiqueta, "Institut", i premem "Crear"
 <img width="1920" height="1080" alt="imagen" src="https://github.com/user-attachments/assets/e3cf96a7-43de-4a56-a8dc-a8c632e733e6" />
+Fem clic a la icona dels tres punts, accedim a "Color de l'etiqueta" i triem el color verd
 <img width="1920" height="1080" alt="imagen" src="https://github.com/user-attachments/assets/dac41ca0-fe11-4380-a626-966d76ff6ee2" />
+Fem clic a la icona de l'engranatge i accedim a "Mostra tota la configuració
 <img width="1920" height="1080" alt="imagen" src="https://github.com/user-attachments/assets/e417a03d-fc7a-4ca1-8612-92cde0bae41e" />
+Accedim a l'apartat "Filtres i adreces bloquejades" i fem clic a "Crea un filtre"
 <img width="1920" height="1080" alt="imagen" src="https://github.com/user-attachments/assets/f01ec4e3-bfd3-48ff-b3ea-70a3d8b7ed3f" />
+A l'apartat "Conté les paraules", hi escrivim "puig" hi li donem a "crear un filtre" 
 <img width="1920" height="1080" alt="imagen" src="https://github.com/user-attachments/assets/3e98c5ad-f853-4f3a-93e1-dd4d2c7c18d3" />
+En aplicar etiqueta seleccionem "institut" i cliquem en "crear un filtre" 
 <img width="1920" height="1080" alt="imagen" src="https://github.com/user-attachments/assets/12f22752-34e1-4ab6-96dd-5398d5dde060" />
+Ara en "conte les paraules" escrivim "publicitat" i cliquem a "crear un filtre"
 <img width="1920" height="1080" alt="imagen" src="https://github.com/user-attachments/assets/f0cf85cc-6e37-4c2a-87c6-87191a0bf316" />
+Seleccionem "Omet de la safata d'entarada (archiva-ho)" y "en clasifica com a" seleccionem "promoció"
 <img width="1920" height="1080" alt="imagen" src="https://github.com/user-attachments/assets/d90afa2f-92e6-48d7-9695-2c74c9ab9a18" />
+Ara tornem a crear un filtre i a "De" escribim "Rusben@elpuig.xeill.net OR Caridadcastillo@elpuig.xeill.net" i cliquem a "crear filtre"
 <img width="1920" height="1080" alt="imagen" src="https://github.com/user-attachments/assets/cb682a84-4e18-4dab-a25d-c3a46bececf7" />
+Seleccionem "Marca sempre com important"
 <img width="1920" height="1080" alt="imagen" src="https://github.com/user-attachments/assets/d25d7a61-978d-4c04-b8b4-ba1e1dd599ee" />
+Anem a l'apartat "general" de configuració, baixem fins al final i cliquem a "Resposta automatica activada" escribim la data, en assumptes "Vacances" i a missatge posem "Estic de vacances!"
 <img width="1920" height="1080" alt="imagen" src="https://github.com/user-attachments/assets/ae17d4d5-ab82-4d2c-83fd-fae662a34fa6" />
