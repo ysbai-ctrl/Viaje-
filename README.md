@@ -138,11 +138,10 @@ POP3 descarga els correus directament a un dispositiu, el servidor els borra, pe
 
 ---
 
-## 3. Dues sessions obertes alhora
+## 3. Missatge Cuenta A i B 
 
-S'han obert dues sessions simultànies al navegador: el **Compte A** en una finestra normal i el **Compte B** en una finestra d'incògnit.
 
-![Dues sessions obertes simultàniament](img/captura2.png)
+<img width="1920" height="1080" alt="imagen" src="https://github.com/user-attachments/assets/d8235ae5-be8a-42bb-8356-e5d14cc66ac8" />
 
 ---
 
