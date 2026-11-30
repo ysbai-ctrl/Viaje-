@@ -29,4 +29,4 @@ Amb IMAP, els correus es queden guardats al servidor (al núvol) i es van actual
 | **Autenticación** | Sí | Sí |
 
 
-<img width="1920" height="1080" alt="Captura desde 2026-11-19 13-42-20" src="https://github.com/user-attachments/assets/125b534f-7c9b-4d9c-86c9-eaadcc116863" />
+<img width="1920" height="1080" alt="imagen" src="https://github.com/user-attachments/assets/d3572dac-78d6-42cb-a938-993a31521f09" />
