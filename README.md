@@ -133,7 +133,8 @@ L'accés IMAP està habilitat
 
 ## 2. Diferència entre IMAP i POP3
 
-**IMAP** sincronitza els correus directament amb el servidor, de manera que tots els canvis (llegir, esborrar o moure a carpetes) es reflecteixen a tots els dispositius alhora. En canvi, **POP3** descarrega els missatges en un sol dispositiu i, per defecte, els esborra del servidor, sense sincronitzar les accions entre diferents equips.
+IMAP Mante els correus en el servidor de la nube, el que fa que sigui posible sicronitzar i veure la mateixa safata d'entrada a distints dispositius a la vegada 
+POP3 descarga els correus directament a un dispositiu, el servidor els borra, perque els canvis que es fan en aquell equip no es sicronitzan amb ningun altre 
 
 ---
 
