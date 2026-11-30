@@ -172,12 +172,11 @@ Si mirem les capçaleres Received al codi font del correu, el missatge ha passat
 
 | Què proves | Com | Què esperes | Què ha passat |
 | :--- | :--- | :--- | :--- |
-| **1. Accés IMAP** | Revisant l'apartat *Reenviament i POP/IMAP* a la configuració de Gmail. | Que l'accés IMAP estigui habilitat per defecte. | Està activat i operatiu. |
-| **2. Dues sessions actives** | Obrint el compte A en una finestra normal i el compte B en una d'incògnit. | Poder gestionar tots dos comptes simultàniament sense tancar sessió. | Funcionen tots dos alhora correctament. |
-| **3. Filtre i etiqueta** | Creant un filtre per assumpte «puig» i enviant un correu de A a B. | Que el correu arribi a B amb l'etiqueta «institut» aplicada. | Ha arribat etiquetat com a «institut». |
-| **4. Resposta de correu** | Responent al missatge anterior des del compte B cap al compte A. | Que la resposta arribi a la safata d'entrada del compte A. | S'ha rebut correctament al compte A. |
-| **5. Seguretat (SPF/DKIM/DMARC)** | Obrint l'opció «Mostra l'original» del missatge rebut. | Comprovar l'estat dels tres protocols d'autenticació. | SPF i DKIM apareixen en `PASS`, mentre que DMARC apareix en `FAIL`. |
-| **6. Traçabilitat de servidors** | Cercant i comptant les línies `Received:` al codi font del correu. | Identificar el nombre de servidors pels quals ha passat el missatge. | Ha passat per **2** servidors. |
-
+| 1. Accés IMAP | Entrant a Reenviament i POP/IMAP a la configuració del Gmail. | Veure si l'IMAP està activat d'entrada. | Està activat i va be. |
+| 2. Dues sessions actives | Entrant al compte A des d'una finestra normal i al compte B des d'una d'incògnit. | Fer servir els dos comptes al mateix temps sense haver d'anar sortint i entrant. | Van tots dos alhora perfectament. |
+| 3. Filtre i etiqueta | Fent un filtre per a l'assumpte «puig» i enviant un mail del compte A al B. | Veure si el correu entra a B directament amb l'etiqueta «institut». | Sí, ha arribat directe amb l'etiqueta «institut». |
+| 4. Resposta de correu | Contestant el correu d'abans des del compte B al compte A. | Veure si la resposta arriba a la safata d'entrada d'A. | Sí, ha entrat perfectament al compte A. |
+| 5. Seguretat (SPF/DKIM/DMARC) | Entrant a «Mostra l'original» dins del missatge rebut. | Veure si els tres protocols d'autenticació estan correctes. | SPF i DKIM surten com a PASS, en canvi el DMARC dona FAIL. |
+| 6. Traçabilitat de servidors | Mirant i comptant quants Received: surten al codi font del mail. | Veure per quants servidors ha anat passant el correu. | Ha passat per 2
 
 
