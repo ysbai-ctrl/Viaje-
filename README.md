@@ -162,26 +162,22 @@ DMARC:FAIL
 
 <img width="1920" height="1080" alt="imagen" src="https://github.com/user-attachments/assets/fe0f2d56-9d4e-40dd-83e4-3af79b398dd0" />
 
+<img width="1920" height="1080" alt="imagen" src="https://github.com/user-attachments/assets/72ea5a2f-a257-4644-9869-e4cf6cf14210" />
 
----
+Si mirem les capçaleres Received al codi font del correu, el missatge ha passat per 2 servidors abans d'arribar al destinatari
 
-## 7. Recompte de servidors (línies `Received`)
 
-Revisant la capçalera tècnica a *Mostra l'original*, el missatge ha passat per un total de **[POSA AQUÍ EL TEU NÚMERO, ex. 3]** servidors (línies `Received:`).
 
-![Línies Received a la capçalera](img/captura6.png)
+## 6. Taula de proves
 
----
+| Què proves | Com | Què esperes | Què ha passat |
+| :--- | :--- | :--- | :--- |
+| **1. Accés IMAP** | Revisant l'apartat *Reenviament i POP/IMAP* a la configuració de Gmail. | Que l'accés IMAP estigui habilitat per defecte. | Està activat i operatiu. |
+| **2. Dues sessions actives** | Obrint el compte A en una finestra normal i el compte B en una d'incògnit. | Poder gestionar tots dos comptes simultàniament sense tancar sessió. | Funcionen tots dos alhora correctament. |
+| **3. Filtre i etiqueta** | Creant un filtre per assumpte «puig» i enviant un correu de A a B. | Que el correu arribi a B amb l'etiqueta «institut» aplicada. | Ha arribat etiquetat com a «institut». |
+| **4. Resposta de correu** | Responent al missatge anterior des del compte B cap al compte A. | Que la resposta arribi a la safata d'entrada del compte A. | S'ha rebut correctament al compte A. |
+| **5. Seguretat (SPF/DKIM/DMARC)** | Obrint l'opció «Mostra l'original» del missatge rebut. | Comprovar l'estat dels tres protocols d'autenticació. | SPF i DKIM apareixen en `PASS`, mentre que DMARC apareix en `FAIL`. |
+| **6. Traçabilitat de servidors** | Cercant i comptant les línies `Received:` al codi font del correu. | Identificar el nombre de servidors pels quals ha passat el missatge. | Ha passat per **2** servidors. |
 
-## 8. Taula de proves
-
-| # | Què proves | Com | Què esperes | Què ha passat |
-| :--- | :--- | :--- | :--- | :--- |
-| **1** | Activació de l'accés IMAP | Accedint a *Configuració > Reenviament i correu POP/IMAP* del Compte A. | Que l'opció IMAP estigui habilitada per permetre la sincronització. | L'accés IMAP estava activat correctament. |
-| **2** | Obertura simultània de dos comptes | Obrint el Compte A en finestra normal i el Compte B en finestra d'incògnit. | Poder gestionar tots dos comptes alhora sense conflictes de sessió. | Totes dues sessions han funcionat de manera independent. |
-| **3** | Filtratge i etiquetatge automàtic | Enviant un correu de A a B amb la paraula «puig» a l'assumpte. | Que el missatge arribi al Compte B amb l'etiqueta «institut» aplicada. | El correu ha entrat a la safata de B amb l'etiqueta «institut». |
-| **4** | Resposta i retorn de missatge | Fent clic a *Respon* des del Compte B sobre el missatge anterior. | Que la resposta arribi a la safata d'entrada del Compte A. | El Compte A ha rebut la resposta en pocs segons. |
-| **5** | Autenticació del correu (SPF, DKIM, DMARC) | Obrint *Més > Mostra l'original* en un dels missatges rebuts. | Que els tres protocols d'autenticació indiquin l'estat `PASS`. | SPF, DKIM i DMARC han donat `PASS` tots tres. |
-| **6** | Traçabilitat de servidors (`Received`) | Comptant les línies `Received:` a la capçalera de *Mostra l'original*. | Identificar el nombre de servidors intermedis que han processat el correu. | S'han comptat **[POSA EL TEU NÚMERO]** línies `Received:`. |
 
 
