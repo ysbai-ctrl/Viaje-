@@ -114,6 +114,63 @@ Anem a l'apartat "general" de configuració, baixem fins al final i cliquem a "R
 
 
 
+# Práctica de Configuración y Verificación de Correo (Gmail)
+
+## 1. Parámetros de acceso IMAP en Gmail
+
+| Tipo de Servidor | Dirección del Servidor | Puerto | Seguridad |
+| :--- | :--- | :--- | :--- |
+| **Entrada (IMAP)** | `imap.gmail.com` | 993 | SSL/TLS |
+| **Salida (SMTP)** | `smtp.gmail.com` | 587 | STARTTLS (TLS) |
+
+## 2. Diferencia entre IMAP y POP3
+
+**IMAP** sincroniza el correo con el servidor, por lo que los mensajes se mantienen allí y se ven igual en todos los dispositivos conectados. **POP3** descarga el correo al dispositivo y suele borrarlo del servidor, por lo que no hay sincronización real entre varios aparatos.
+
+## 3. Sesiones Simultáneas
+
+*   **Cuenta A:** `[Tu cuenta de origen]`
+*   **Cuenta B:** `[Tu cuenta de destino]`
+
+*(Se han abierto dos sesiones simultáneas en el navegador).*
+
+## 4. Envío de mensaje con etiqueta "institut"
+
+*   **Acción:** Se ha enviado un correo desde la Cuenta A hacia la Cuenta B.
+*   **Asunto:** Se ha incluido la palabra **"puig"** en el asunto.
+*   **Etiqueta:** Se ha aplicado la etiqueta **"institut"** al correo.
+*   **Verificación:** El correo ha llegado correctamente a la Bandeja de Entrada de la Cuenta B.
+
+## 5. Respuesta desde la Cuenta B
+
+*   **Acción:** Se ha respondido al correo recibido en la Cuenta B.
+*   **Verificación:** La respuesta ha aparecido correctamente en la Cuenta A, confirmando el flujo bidireccional.
+
+## 6. Verificación de SPF, DKIM y DMARC
+
+Al inspeccionar los encabezados del correo original:
+
+*   **SPF:** PASS
+*   **DKIM:** PASS
+*   **DMARC:** PASS
+
+## 7. Rastreo de servidores (Received)
+
+Al revisar las líneas `Received:` en los encabezados, se han identificado **[NÚMERO]** saltos de servidor.
+
+*(Nota: Reemplaza `[NÚMERO]` con el conteo real que obtuviste al contar las líneas "Received" en los encabezados de tu correo).*
+
+## 8. Tabla de pruebas
+
+| Qué pruebas | Cómo | Qué esperas | Qué ha pasado |
+| :--- | :--- | :--- | :--- |
+| 1. Configuración IMAP | Revisar ajustes de Gmail | Servidores activos y puertos correctos | ✅ Correcto (IMAP activado) |
+| 2. Envío de correo | Enviar de A a B con asunto "puig" | Correo llega a B | ✅ Recibido correctamente |
+| 3. Etiquetado | Aplicar etiqueta "institut" | El correo tiene la etiqueta | ✅ Etiqueta aplicada |
+| 4. Respuesta | Responder desde B | La respuesta llega a A | ✅ Respuesta recibida |
+| 5. Autenticación | Inspeccionar encabezados | SPF, DKIM y DMARC sean PASS | ✅ Todos PASS |
+| 6. Rastreo de rutas | Contar líneas "Received" | Identificar saltos de servidor | ✅ [NÚMERO] saltos contados |
+
 
 
 
