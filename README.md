@@ -146,11 +146,11 @@ POP3 descarga els correus directament a un dispositiu, el servidor els borra, pe
 
 ## 5. Anàlisi de seguretat (SPF, DKIM, DMARC) i traçabilitat
 
-al obrir l'opció **«Mostra l'original»** del missatge rebut s'han obtingut els resultats d'autenticació següents:
+al obrir l'opció "Mostra l'original" del missatge rebut s'han obtingut els resultats d'autenticació següents:
 
-* **SPF:** `PASS` amb la IP `209.85.220.41`
-* **DKIM:** `PASS` amb el domini `://gappssmtp.com`
-* **DMARC:** `FAIL` (el domini del centre `elpuig.xeill.net` no té una política DMARC estricta publicada, encara que SPF i DKIM han validat l'enviament correctament).
+SPF:PASS amb la IP 209.85.220.41
+DKIM:PASS amb el domini ://gappssmtp.com
+DMARC:FAIL 
 
 
 <img width="1920" height="1080" alt="imagen" src="https://github.com/user-attachments/assets/fe0f2d56-9d4e-40dd-83e4-3af79b398dd0" />
