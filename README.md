@@ -139,9 +139,13 @@ POP3 descarga els correus directament a un dispositiu, el servidor els borra, pe
 ---
 
 ## 3. Missatge Cuenta A i B 
+En les dues comptes a funcionat be
+
+<img width="1859" height="1003" alt="imagen" src="https://github.com/user-attachments/assets/0e6b1f40-ddab-4154-bd3f-b6df62ab1826" />
+
+<img width="1327" height="690" alt="imagen" src="https://github.com/user-attachments/assets/fca36951-20ab-4293-88a3-52157bdcb7b3" />
 
 
-<img width="1920" height="1080" alt="imagen" src="https://github.com/user-attachments/assets/d8235ae5-be8a-42bb-8356-e5d14cc66ac8" />
 
 ---
 
