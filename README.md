@@ -27,7 +27,7 @@ Amb IMAP, els correus es queden guardats al servidor (al núvol) i es van actual
 | **Puerto** | `993` | `465` / `587` |
 | **Seguridad** | `SSL` | `SSL` / `TLS` |
 | **Autenticación** | Sí | Sí |
-
+.
 
 
 ## Filtres al GMAIL
