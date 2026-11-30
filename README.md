@@ -127,53 +127,34 @@ L'accés IMAP està habilitat
 | **Entrada (IMAP)** | `://gmail.com` | `993` | SSL/TLS | Obligatòria (usuari i contrasenya) |
 | **Sortida (SMTP)** | `://gmail.com` | `465` (SSL) / `587` (TLS) | SSL/TLS | Obligatòria (usuari i contrasenya) |
 
-![Configuració IMAP activada](img/captura1.png)
-
----
-
 ## 2. Diferència entre IMAP i POP3
 
 IMAP Mante els correus en el servidor de la nube, el que fa que sigui posible sicronitzar i veure la mateixa safata d'entrada a distints dispositius a la vegada 
 POP3 descarga els correus directament a un dispositiu, el servidor els borra, perque els canvis que es fan en aquell equip no es sicronitzan amb ningun altre 
 
----
 
-## 3. Missatge Cuenta A i B 
-En les dues comptes a funcionat be
+## 3. Missatge de compte A a B 
 
 <img width="1859" height="1003" alt="imagen" src="https://github.com/user-attachments/assets/0e6b1f40-ddab-4154-bd3f-b6df62ab1826" />
+## 4. Missatge de compte B a A
 
 <img width="1327" height="690" alt="imagen" src="https://github.com/user-attachments/assets/fca36951-20ab-4293-88a3-52157bdcb7b3" />
 
 
-
 ---
 
-## 4. Enviament de missatge amb «puig» i etiqueta «institut»
 
-S'ha enviat un missatge des del Compte A cap al Compte B amb la paraula `puig` a l'assumpte i s'ha comprovat que el filtre hi aplica automàticament l'etiqueta **«institut»**.
+## 5. Anàlisi de seguretat (SPF, DKIM, DMARC) i traçabilitat
 
-![Missatge rebut amb l'etiqueta institut](img/captura3.png)
+al obrir l'opció **«Mostra l'original»** del missatge rebut s'han obtingut els resultats d'autenticació següents:
 
----
+* **SPF:** `PASS` amb la IP `209.85.220.41`
+* **DKIM:** `PASS` amb el domini `://gappssmtp.com`
+* **DMARC:** `FAIL` (el domini del centre `elpuig.xeill.net` no té una política DMARC estricta publicada, encara que SPF i DKIM han validat l'enviament correctament).
 
-## 5. Resposta des del Compte B cap al Compte A
 
-S'ha respost el missatge des del Compte B i s'ha verificat la recepció correcta a la safata d'entrada del Compte A.
+<img width="1920" height="1080" alt="imagen" src="https://github.com/user-attachments/assets/fe0f2d56-9d4e-40dd-83e4-3af79b398dd0" />
 
-![Resposta rebuda al Compte A](img/captura4.png)
-
----
-
-## 6. Autenticació del missatge (SPF, DKIM i DMARC)
-
-En obrir l'opció *Mostra l'original* del missatge rebut, es comprova que els tres protocols d'autenticació són correctes:
-
-* **SPF:** `PASS`
-* **DKIM:** `PASS`
-* **DMARC:** `PASS`
-
-![Resultats SPF, DKIM i DMARC](img/captura5.png)
 
 ---
 
