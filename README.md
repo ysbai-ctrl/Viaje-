@@ -149,7 +149,14 @@ POP3 descarga els correus directament a un dispositiu, el servidor els borra, pe
 al obrir l'opció "Mostra l'original" del missatge rebut s'han obtingut els resultats d'autenticació següents:
 
 SPF:PASS amb la IP 209.85.220.41
+
+
+
 DKIM:PASS amb el domini ://gappssmtp.com
+
+
+
+
 DMARC:FAIL 
 
 
