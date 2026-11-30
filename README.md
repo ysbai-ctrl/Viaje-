@@ -28,6 +28,9 @@ Amb IMAP, els correus es queden guardats al servidor (al núvol) i es van actual
 | **Seguridad** | `SSL` | `SSL` / `TLS` |
 | **Autenticación** | Sí | Sí |
 
+
+
+## Filtres al GMAIL
 En primer lloc, fem clic a la icona "+" per crear una etiqueta nova
 
 <img width="1920" height="1080" alt="imagen" src="https://github.com/user-attachments/assets/d3572dac-78d6-42cb-a938-993a31521f09" />
@@ -80,75 +83,4 @@ Anem a l'apartat "general" de configuració, baixem fins al final i cliquem a "R
 
 
 
-# 📧 Configuració d'Etiquetes, Filtres i Resposta Automàtica a Gmail
 
-Guia pas a pas per organitzar la safata d'entrada mitjançant etiquetes personalitzades, filtres automàtics i respostes de vacances.
-
----
-
-## 🏷️ 1. Creació i personalització d'etiquetes
-
-### Pas 1: Crear una etiqueta nova
-En primer lloc, fem clic a la icona **"+"** al menú lateral per crear una etiqueta nova.
-
-<img width="1920" height="1080" alt="Crear etiqueta" src="https://github.com/user-attachments/assets/d3572dac-78d6-42cb-a938-993a31521f09" />
-
-### Pas 2: Anomenar l'etiqueta
-Escrivim el nom de l'etiqueta, **"Institut"**, i premem **"Crear"**.
-
-<img width="1920" height="1080" alt="Anomenar etiqueta Institut" src="https://github.com/user-attachments/assets/e3cf96a7-43de-4a56-a8dc-a8c632e733e6" />
-
-### Pas 3: Assignar un color
-Fem clic a la icona dels tres punts al costat de l'etiqueta, accedim a **"Color de l'etiqueta"** i triem el color verd.
-
-<img width="1920" height="1080" alt="Canviar color etiqueta" src="https://github.com/user-attachments/assets/dac41ca0-fe11-4380-a626-966d76ff6ee2" />
-
----
-
-## ⚙️ 2. Configuració de filtres
-
-### Pas 4: Accedir a la configuració avançada
-Fem clic a la icona de l'engranatge a la part superior dreta i accedim a **"Mostra tota la configuració"**.
-
-<img width="1920" height="1080" alt="Mostra tota la configuració" src="https://github.com/user-attachments/assets/e417a03d-fc7a-4ca1-8612-92cde0bae41e" />
-
-### Pas 5: Anar a l'apartat de filtres
-Accedim a la pestanya **"Filtres i adreces bloquejades"** i fem clic a **"Crea un filtre"**.
-
-<img width="1920" height="1080" alt="Filtres i adreces bloquejades" src="https://github.com/user-attachments/assets/f01ec4e3-bfd3-48ff-b3ea-70a3d8b7ed3f" />
-
-### Filtre 1: Etiquetar correus de l'institut
-1. A l'apartat **"Conté les paraules"**, hi escrivim `puig` i fem clic a **"Crea un filtre"**.
-
-<img width="1920" height="1080" alt="Filtre paraula puig" src="https://github.com/user-attachments/assets/3e98c5ad-f853-4f3a-93e1-dd4d2c7c18d3" />
-
-2. Marquem l'opció **"Aplica l'etiqueta"**, seleccionem **"Institut"** i fem clic a **"Crea un filtre"**.
-
-<img width="1920" height="1080" alt="Aplicar etiqueta Institut" src="https://github.com/user-attachments/assets/12f22752-34e1-4ab6-96dd-5398d5dde060" />
-
-### Filtre 2: Arxivar publicitat
-1. Tornem a crear un filtre. A l'apartat **"Conté les paraules"**, hi escrivim `publicitat` i fem clic a **"Crea un filtre"**.
-
-<img width="1920" height="1080" alt="Filtre paraula publicitat" src="https://github.com/user-attachments/assets/f0cf85cc-6e37-4c2a-87c6-87191a0bf316" />
-
-2. Seleccionem **"Omet de la safata d'entrada (arxiva-ho)"**, marquem **"Classifica com a"** triant **"Promocions"** i confirmem.
-
-<img width="1920" height="1080" alt="Arxivar i classificar com a promoció" src="https://github.com/user-attachments/assets/d90afa2f-92e6-48d7-9695-2c74c9ab9a18" />
-
-### Filtre 3: Destacar remitents importants
-1. Creem un nou filtre i, al camp **"De"**, hi escrivim `Rusben@elpuig.xeill.net OR Caridadcastillo@elpuig.xeill.net`. Premem **"Crea un filtre"**.
-
-<img width="1920" height="1080" alt="Filtre remitents" src="https://github.com/user-attachments/assets/cb682a84-4e18-4dab-a25d-c3a46bececf7" />
-
-2. Seleccionem l'opció **"Marca sempre com a important"** i guardem el filtre.
-
-<img width="1920" height="1080" alt="Marca sempre com a important" src="https://github.com/user-attachments/assets/d25d7a61-978d-4c04-b8b4-ba1e1dd599ee" />
-
----
-
-## 🏖️ 3. Resposta automàtica
-
-### Pas 6: Activar el missatge de vacances
-Anem a l'apartat **"General"** de la configuració, baixem fins al final i activem **"Resposta automàtica activada"**. Establim les dates, escrivim `"Vacances"` a l'assumpte, `"Estic de vacances!"` al cos del missatge i desem els canvis.
-
-<img width="1920" height="1080" alt="Resposta automàtica" src="https://github.com/user-attachments/assets/ae17d4d5-ab82-4d2c-83fd-fae662a34fa6" />
