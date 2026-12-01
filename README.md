@@ -183,8 +183,10 @@ Si mirem les capçaleres Received al codi font del correu, el missatge ha passat
 ## VIATGE 
 maps [Ver ruta por Roma en Google Maps](https://www.google.com/maps/dir/Aeropuerto+de+Roma-Fiumicino,+Fiumicino,+Roma,+Italia/Colosseu,+P.za+del+Colosseo,+1,+00184+Roma+RM,+It%C3%A0lia/Bas%C3%ADlica+de+Sant+Pere,+Piazza+San+Pietro,+00120+Citt%C3%A0+del+Vaticano,+Ciutat+del+Vatic%C3%A0/Fontana+di+Trevi,+Piazza+di+Trevi,+00187+Roma+RM,+It%C3%A0lia/Pante%C3%B3+d%27Agripa,+Piazza+della+Rotonda,+00186+Roma+RM,+It%C3%A0lia/Castillo+de+Sant%27Angelo,+Lungotevere+Castello,+Roma,+Italia/Galer%C3%ADa+Borghese,+Piazzale+Scipione+Borghese,+Roma,+Italia/Bas%C3%ADlica+de+San+Pablo+Extramuros,+Piazzale+San+Paolo,+Roma,+Italia/@41.8627437,12.3050435,11.96z/data=!4m50!4m49!1m5!1m1!1s0x1325f07938981467:0x77b0353830a03e8!2m2!1d12.2462384!2d41.7998868!1m5!1m1!1s0x132f61b6532013ad:0x28f1c82e908503c4!2m2!1d12.4922309!2d41.8902102!1m5!1m1!1s0x132f6061b7149b59:0x724bf077cd875283!2m2!1d12.4539367!2d41.9021667!1m5!1m1!1s0x132f6053278340d5:0xf676f1e1cc02bbb6!2m2!1d12.483313!2d41.9009325!1m5!1m1!1s0x132f604f678640a9:0xcad165fa2036ce2c!2m2!1d12.4768729!2d41.8986108!1m5!1m1!1s0x132f6057379538f3:0x608374a90f8c1d18!2m2!1d12.466276!2d41.9030632!1m5!1m1!1s0x132f610620030321:0x8269923f21a1e8f!2m2!1d12.4921417!2d41.9142103!1m5!1m1!1s0x13258a991c7d8553:0x1b64234389865c7a!2m2!1d12.4768211!2d41.8586972!3e0?entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D)
 ## GOOGLE SHEETS 
+Full de càlcul amb el pressupost, gastos i total
 [Ver hoja de cálculo en Google Sheets](https://docs.google.com/spreadsheets/d/14UgxIx-PHNrNMLt3ZieyzirQSETSwGCtTgpTptjlSZs/edit?usp=sharing)
 ## CALENDARIO 
-<img width="1853" height="1042" alt="imagen" src="https://github.com/user-attachments/assets/d5b24f6b-8f51-4c7e-897f-1831dad2cf80" />
-<img width="1853" height="1042" alt="imagen" src="https://github.com/user-attachments/assets/484649cd-0639-4725-b961-2f62d4cc3e70" />
+<img width="1365" height="767" alt="image" src="https://github.com/user-attachments/assets/3a93a221-59e8-4e1d-8197-201c552156e9" />
+<img width="1365" height="767" alt="image" src="https://github.com/user-attachments/assets/e82c099c-661e-4fcc-a5b4-f5c70562a7e5" />
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/6580db99-ca90-4211-a867-e363ca3c1dd1" />
 
