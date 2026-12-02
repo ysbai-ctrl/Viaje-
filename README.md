@@ -124,8 +124,8 @@ L'accés IMAP està habilitat
 
 | Tipus de servidor | Adreça del servidor | Port | Xifratge / Seguretat | Autenticació |
 | :--- | :--- | :--- | :--- | :--- |
-| **Entrada (IMAP)** | `://gmail.com` | `993` | SSL/TLS | Obligatòria (usuari i contrasenya) |
-| **Sortida (SMTP)** | `://gmail.com` | `465` (SSL) / `587` (TLS) | SSL/TLS | Obligatòria (usuari i contrasenya) |
+| **Entrada (IMAP)** | `imap.gmail.com` | `993` | SSL/TLS | Obligatòria (usuari i contrasenya) |
+| **Sortida (SMTP)** | `smtp.gmail.com` | `465` (SSL) / `587` (TLS) | SSL/TLS | Obligatòria (usuari i contrasenya) |
 
 ## 2. Diferència entre IMAP i POP3
 
